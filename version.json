@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "Car-Wash.apk",
-  "notes": "Créneaux du jeudi matin et file d’attente des clients (inscription par e-mail)."
+  "notes": "Les véhicules des fiches clients apparaissent dans l’onglet Véhicules, et les deux fiches restent synchronisées."
 }
