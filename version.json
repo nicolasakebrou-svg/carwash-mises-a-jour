@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apk": "Car-Wash.apk",
-  "notes": "Sauvegarde et restauration, synchronisation Wi-Fi entre appareils, lecture vocale et mode pas à pas, rappels, bilan mensuel en PDF, mise à jour automatique, fichier clients avec e-mail de rappel."
+  "notes": "Les boutons Nouveau nettoyage et Nouvelle recette n'apparaissent plus que dans leur onglet."
 }
