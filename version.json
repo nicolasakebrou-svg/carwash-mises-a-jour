@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apk": "Car-Wash.apk",
-  "notes": "Les boutons Nouveau nettoyage et Nouvelle recette n'apparaissent plus que dans leur onglet."
+  "notes": "Créneaux du jeudi matin et file d’attente des clients (inscription par e-mail)."
 }
