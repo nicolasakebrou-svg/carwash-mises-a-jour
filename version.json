@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apk": "Car-Wash.apk",
-  "notes": "Affichage optimisé pour smartphone et tablette : boutons plus grands, tableaux en fiches sur téléphone, fenêtres en plein écran, et réglage « Taille d’affichage »."
+  "notes": "Planning des jeudis : le nom du propriétaire s’affiche à droite de chaque véhicule. Inscription sur la file d’attente : le message demande Nom Prénom, Service, Téléphone, Mail, Modèle et Plaque du véhicule, Prestation et Jeudis indisponibles, et ces informations remplissent la fiche client."
 }
