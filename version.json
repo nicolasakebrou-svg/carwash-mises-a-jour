@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apk": "Car-Wash.apk",
-  "notes": "Affichage optimisé pour smartphone et tablette : boutons plus grands, tableaux en fiches sur téléphone, fenêtres en plein écran, et réglage « Taille d’affichage »."
+  "notes": "Nouveaux logos : Clients, Bilan mensuel, Sauvegarde & réglages, Profils, Administrateur et Éducateur. Inclut aussi la version 2.0 : nom du propriétaire sur le planning des jeudis et inscription sur la file d’attente alignée sur la fiche client."
 }
