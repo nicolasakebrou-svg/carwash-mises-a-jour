@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.6",
   "apk": "Car-Wash.apk",
-  "notes": "Nouvelle présentation : l'accueil s'ouvre sur le prochain nettoyage, avec de grands raccourcis. Écran de connexion et affichages adaptés des jeunes plus clairs. Affichage optimisé pour la tablette, le PC et les fenêtres ancrées de Windows."
+  "notes": "La touche retour d'Android revient à l'écran précédent et ne ferme plus l'application."
 }
