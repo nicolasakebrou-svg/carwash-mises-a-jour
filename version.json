@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apk": "Car-Wash.apk",
-  "notes": "Partage Wi-Fi protégé, sauvegardes sans les codes, question avant de quitter une saisie, application plus rapide. À installer sur tous les appareils."
+  "notes": "Un code protège le profil Administrateur, avec un code de secours. En supprimant un jeune, tu choisis ce qui est effacé."
 }
