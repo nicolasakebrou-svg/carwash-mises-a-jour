@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apk": "Car-Wash.apk",
-  "notes": "Nouveaux logos : Clients, Bilan mensuel, Sauvegarde & réglages, Profils, Administrateur et Éducateur. Inclut aussi la version 2.0 : nom du propriétaire sur le planning des jeudis et inscription sur la file d’attente alignée sur la fiche client."
+  "notes": "Corrections : deux clients avec le même modèle de voiture ne se mélangent plus, numéros de recettes et de dépenses uniques, demande remise en attente si son nettoyage est supprimé, apostrophes, date du dernier nettoyage et date du jour après minuit."
 }
