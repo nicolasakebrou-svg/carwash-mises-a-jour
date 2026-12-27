@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apk": "Car-Wash.apk",
-  "notes": "Corrections : deux clients avec le même modèle de voiture ne se mélangent plus, numéros de recettes et de dépenses uniques, demande remise en attente si son nettoyage est supprimé, apostrophes, date du dernier nettoyage et date du jour après minuit."
+  "notes": "Nouvelle présentation : l'accueil s'ouvre sur le prochain nettoyage, avec de grands raccourcis. Écran de connexion et affichages adaptés des jeunes plus clairs. Affichage optimisé pour la tablette, le PC et les fenêtres ancrées de Windows."
 }
