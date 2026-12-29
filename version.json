@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
+  "versionCode": 22,
+  "versionName": "2.11",
   "apk": "Car-Wash.apk",
-  "notes": "Affichage ajusté quand Car Wash occupe la moitié, le tiers ou les deux tiers de l'écran d'un PC."
+  "notes": "La synchronisation Wi-Fi marche aussi avec Car Wash sur PC. Mets tous tes appareils à jour avant de synchroniser."
 }
