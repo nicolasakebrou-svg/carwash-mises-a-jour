@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apk": "Car-Wash.apk",
-  "notes": "Un code protège le profil Administrateur, avec un code de secours. En supprimant un jeune, tu choisis ce qui est effacé."
+  "notes": "À l'ouverture, l'appli montre Augosoma Centaurus aux couleurs de Car Wash, puis le logo Car Wash. Le menu a aussi des bulles."
 }
